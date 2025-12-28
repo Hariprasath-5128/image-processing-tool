@@ -1,0 +1,34 @@
+# Compiled C executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Output images
+*_output.bmp
+*_processed.bmp
+
+# Logs
+*.log
